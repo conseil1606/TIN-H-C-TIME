@@ -1,47 +1,121 @@
-<html>
-   <head>
-    <title>danhgia</title>
-    <meta charset="UTF-8">
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <title>danhgia</title>
+  <meta charset="UTF-8">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-      <style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('dgiabg.webp');
+      background-size: cover;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+      margin: 0;
+      background-position: center;
+      font-family: 'Roboto Condensed', sans-serif;
+      color: white;
+    }
+
     h1 {
       font-family: 'Black Ops One', sans-serif;
       color: white;
+      font-size: 70px;
+      margin: 0 0 20px 0;
+      text-align: center;
     }
-   p {
-      font-family: 'Roboto Condensed', sans-serif;
+
+    p {
       color: white;
-    }     
+      font-size: 40px;
+      margin: 0;
+    }
+
+    .home-link {
+      display: inline-block;
+      margin: 20px 0 0 45px;
+      text-decoration: none;
+    }
+
+    .box {
+      background-color: rgba(0, 0, 0, 0.8);
+      width: min(1425px, calc(100% - 90px));
+      min-height: 500px;
+      margin: 20px auto 75px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      box-sizing: border-box;
+      border-radius: 16px;
+    }
+
+    table {
+      width: 100%;
+      max-width: 950px;
+      border-collapse: separate;
+      border-spacing: 0 24px;
+    }
+
+    td {
+      vertical-align: middle;
+      padding: 0 12px;
+    }
+
+    td:first-child {
+      width: 260px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      height: 64px;
+      padding: 0 20px;
+      font-size: 28px;
+      font-family: 'Roboto Condensed', sans-serif;
+      border-radius: 10px;
+      border: none;
+      box-sizing: border-box;
+      outline: none;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      height: 64px;
+      font-size: 30px;
+      font-family: 'Roboto Condensed', sans-serif;
+      font-weight: 700;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
   </style>
-  </head>
- <body style="background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url('dgiabg.webp');background-size:cover;background-repeat:no-repeat;min-height:100vh;margin:0;background-position:center">
- <a href="index.html"><p style="font-size:70px">HOME</p></a>
-    <center>
-    <div style="background-color:rgba(0,0,0,0.8);margin-left:45px; width:1425px;height:500px;margin-bottom:75px;display:flex; align-items:center; justify-content:space-between; padding: 0 40px; box-sizing: border-box;">
-    <table style="table-size:500px">
-       <caption><h1 style="font-size:70px">ĐÁNH GIÁ</h1></caption>
-       <tr>
-          <td><p style="font-size:40px">Họ Và Tên</p></td>
-          <td><input type="text"></td>
-       </tr>
-       <tr>
-          <td><p style="font-size:40px">Lớp</p></td>
-          <td><input type="text"></td>
-       </tr>
-       <tr>
-          <td><p style="font-size:40px">Đánh giá</p></td>
-          <td><input type="text"></td>
-       </tr>
-       <tr>
-          <td><input type="submit" value="Gửi"></a></td>
-       </tr>
-    </table>
-    </div>
-    </center>
- </body>
+</head>
+<body>
+  <a class="home-link" href="index.html"><p style="font-size: 70px;">HOME</p></a>
+
+  <div class="box">
+    <form action="index.html" method="get" style="width: 100%; display: flex; justify-content: center;">
+      <table>
+        <caption><h1>ĐÁNH GIÁ</h1></caption>
+        <tr>
+          <td><p>Họ Và Tên</p></td>
+          <td><input type="text" name="hoten" required></td>
+        </tr>
+        <tr>
+          <td><p>Lớp</p></td>
+          <td><input type="text" name="lop" required></td>
+        </tr>
+        <tr>
+          <td><p>Đánh giá</p></td>
+          <td><input type="text" name="danhgia" required></td>
+        </tr>
+        <tr>
+          <td colspan="2"><input type="submit" value="Gửi"></td>
+        </tr>
+      </table>
+    </form>
+  </div>
+</body>
 </html>
